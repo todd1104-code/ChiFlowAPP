@@ -1,0 +1,5 @@
+{
+  "name": "正航FlowAI_V2",
+  "description": "A clinical-tech style dashboard for enterprise workflow diagnosis, featuring bottleneck analysis, voided document tracking, and process efficiency metrics.",
+  "requestFramePermissions": []
+}
